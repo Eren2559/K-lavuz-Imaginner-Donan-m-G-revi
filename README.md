@@ -1,1 +1,1 @@
-# K-lavuz-Imaginner-Donan-m-G-revi
+# Kılavuz-Imaginner-Donanım-Görevi
